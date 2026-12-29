@@ -1,0 +1,115 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+  --fondo: light-dark(#f6f4ef, #131918);
+  --superficie: light-dark(#fffefb, #1b2322);
+  --hundido: light-dark(#ebe8e0, #0e1312);
+  --texto: light-dark(#22302e, #e7ebe6);
+  --tenue: light-dark(#56625f, #a4b0ab);
+  --linea: light-dark(#dfdad0, #2c3735);
+  --control: light-dark(#7f8884, #74827d);
+  --primario: light-dark(#0f665f, #74c9bd);
+  --primario-fuerte: light-dark(#0a4e49, #95dacf);
+  --sobre-primario: light-dark(#ffffff, #0b2320);
+  --suave: light-dark(#dcebe6, #1f3835);
+  --aviso: light-dark(#7d4600, #f0c27b);
+  --aviso-suave: light-dark(#fbecd2, #35291a);
+}
+
+:root[data-tema='claro'] {
+  color-scheme: light;
+}
+
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--fuente), system-ui, sans-serif;
+  --color-fondo: var(--fondo);
+  --color-superficie: var(--superficie);
+  --color-hundido: var(--hundido);
+  --color-texto: var(--texto);
+  --color-tenue: var(--tenue);
+  --color-linea: var(--linea);
+  --color-control: var(--control);
+  --color-primario: var(--primario);
+  --color-primario-fuerte: var(--primario-fuerte);
+  --color-sobre-primario: var(--sobre-primario);
+  --color-suave: var(--suave);
+  --color-aviso: var(--aviso);
+  --color-aviso-suave: var(--aviso-suave);
+}
+
+@layer base {
+  body {
+    background: var(--fondo);
+    color: var(--texto);
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--primario);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+}
+
+@utility boton {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.625rem;
+  padding: 0.5rem 1.125rem;
+  font-weight: 600;
+  transition: background-color 150ms;
+}
+
+@utility boton-primario {
+  background: var(--primario);
+  color: var(--sobre-primario);
+
+  &:hover {
+    background: var(--primario-fuerte);
+  }
+}
+
+@utility boton-secundario {
+  border: 1px solid var(--control);
+
+  &:hover {
+    background: var(--hundido);
+  }
+}
+
+@utility campo {
+  min-height: 2.75rem;
+  width: 100%;
+  border: 1px solid var(--control);
+  border-radius: 0.625rem;
+  background: var(--superficie);
+  padding: 0.5rem 0.875rem;
+
+  &::placeholder {
+    color: var(--tenue);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

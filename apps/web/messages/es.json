@@ -1,0 +1,81 @@
+{
+  "general": {
+    "lema": "Tu vida, organizada inteligentemente.",
+    "saltarAlContenido": "Saltar al contenido",
+    "prototipo": "Prototipo con datos de ejemplo"
+  },
+  "apariencia": {
+    "titulo": "Apariencia",
+    "claro": "Claro",
+    "oscuro": "Oscuro",
+    "automatico": "Automática"
+  },
+  "idioma": { "cambiar": "English" },
+  "ingresar": {
+    "titulo": "Iniciar sesión",
+    "bienvenida": "Sacate los pendientes de la cabeza",
+    "descripcion": "Contale a SYQEN lo que tenés que hacer, con tus palabras. Lo convierte en tareas, horarios y recordatorios.",
+    "correo": "Correo electrónico",
+    "contrasena": "Contraseña",
+    "mostrar": "Mostrar contraseña",
+    "ocultar": "Ocultar contraseña",
+    "entrar": "Iniciar sesión"
+  },
+  "menu": {
+    "principal": "Navegación principal",
+    "hoy": "Hoy",
+    "tareas": "Tareas",
+    "calendario": "Calendario",
+    "asistente": "Asistente",
+    "proximamente": "Pronto"
+  },
+  "hoy": {
+    "titulo": "Hoy",
+    "agregar": "Agregar tarea",
+    "agregarEjemplo": "¿Qué tenés que hacer?",
+    "ahora": "Ahora",
+    "minutos": "{minutos} min",
+    "completar": "Marcar como completada",
+    "despues": "Dejar para después",
+    "tareas": "Después",
+    "sinMas": "No hay nada más para hoy.",
+    "todoListo": "Terminaste lo de hoy",
+    "todoListoDetalle": "Podés sumar otra tarea o dejarlo acá.",
+    "completadas": "Completadas ({cantidad})",
+    "reabrir": "Volver a pendiente",
+    "agenda": "Agenda"
+  },
+  "asistente": {
+    "titulo": "Asistente",
+    "conversacion": "Conversación",
+    "vos": "Vos",
+    "escribir": "Escribile a SYQEN",
+    "enviar": "Enviar",
+    "consumo": "Usaste {usados} de {limite} mensajes este mes",
+    "tareasCreadas": "2 tareas creadas",
+    "confirmarTitulo": "¿Eliminar esta tarea?",
+    "confirmarDetalle": "Va a la papelera. Podés recuperarla durante 30 días.",
+    "eliminar": "Eliminar tarea",
+    "conservar": "Conservar",
+    "eliminada": "Tarea eliminada",
+    "conservada": "La tarea se conservó",
+    "respuestaPrototipo": "Esto es un prototipo: todavía no puedo responder. Lo voy a hacer en la etapa de inteligencia artificial."
+  },
+  "ejemplo": {
+    "parcial": "Repasar la unidad 3 para el parcial",
+    "luz": "Pagar la luz",
+    "turno": "Pedir turno con el dentista",
+    "compras": "Hacer la lista de compras",
+    "correo": "Responder el correo de la facultad",
+    "clase": "Clase de Sistemas",
+    "aula": "Aula 12",
+    "almuerzo": "Almuerzo con Lucía",
+    "gimnasio": "Gimnasio",
+    "pedido": "Tengo que pagar la luz antes del viernes y pedir turno con el dentista",
+    "respuesta": "Listo. Agregué las dos tareas. A la del dentista no le puse fecha: ¿para cuándo la querés?",
+    "vence": "Vence el viernes",
+    "sinFecha": "Sin fecha",
+    "pedidoEliminar": "Para el mes que viene. Y borrá la lista de compras, ya la hice",
+    "respuestaEliminar": "Le puse fecha al turno. Para borrar la otra tarea necesito que lo confirmes:"
+  }
+}

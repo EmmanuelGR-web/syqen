@@ -1,0 +1,81 @@
+{
+  "general": {
+    "lema": "Your life, intelligently organized.",
+    "saltarAlContenido": "Skip to content",
+    "prototipo": "Prototype with sample data"
+  },
+  "apariencia": {
+    "titulo": "Appearance",
+    "claro": "Light",
+    "oscuro": "Dark",
+    "automatico": "Automatic"
+  },
+  "idioma": { "cambiar": "Español" },
+  "ingresar": {
+    "titulo": "Sign in",
+    "bienvenida": "Get your to-dos out of your head",
+    "descripcion": "Tell SYQEN what you need to do, in your own words. It turns it into tasks, times and reminders.",
+    "correo": "Email",
+    "contrasena": "Password",
+    "mostrar": "Show password",
+    "ocultar": "Hide password",
+    "entrar": "Sign in"
+  },
+  "menu": {
+    "principal": "Main navigation",
+    "hoy": "Today",
+    "tareas": "Tasks",
+    "calendario": "Calendar",
+    "asistente": "Assistant",
+    "proximamente": "Soon"
+  },
+  "hoy": {
+    "titulo": "Today",
+    "agregar": "Add task",
+    "agregarEjemplo": "What do you need to do?",
+    "ahora": "Now",
+    "minutos": "{minutos} min",
+    "completar": "Mark as done",
+    "despues": "Leave for later",
+    "tareas": "Later",
+    "sinMas": "Nothing else for today.",
+    "todoListo": "You're done for today",
+    "todoListoDetalle": "Add another task or leave it here.",
+    "completadas": "Done ({cantidad})",
+    "reabrir": "Move back to pending",
+    "agenda": "Schedule"
+  },
+  "asistente": {
+    "titulo": "Assistant",
+    "conversacion": "Conversation",
+    "vos": "You",
+    "escribir": "Message SYQEN",
+    "enviar": "Send",
+    "consumo": "You've used {usados} of {limite} messages this month",
+    "tareasCreadas": "2 tasks created",
+    "confirmarTitulo": "Delete this task?",
+    "confirmarDetalle": "It goes to the trash. You can restore it for 30 days.",
+    "eliminar": "Delete task",
+    "conservar": "Keep it",
+    "eliminada": "Task deleted",
+    "conservada": "The task was kept",
+    "respuestaPrototipo": "This is a prototype, so I can't reply yet. That comes in the artificial intelligence stage."
+  },
+  "ejemplo": {
+    "parcial": "Review unit 3 for the exam",
+    "luz": "Pay the electricity bill",
+    "turno": "Book a dentist appointment",
+    "compras": "Write the shopping list",
+    "correo": "Reply to the university email",
+    "clase": "Systems class",
+    "aula": "Room 12",
+    "almuerzo": "Lunch with Lucía",
+    "gimnasio": "Gym",
+    "pedido": "I need to pay the electricity bill before Friday and book a dentist appointment",
+    "respuesta": "Done. I added both tasks. The dentist one has no date: when would you like it?",
+    "vence": "Due Friday",
+    "sinFecha": "No date",
+    "pedidoEliminar": "Next month. And delete the shopping list, I already did it",
+    "respuestaEliminar": "I set a date for the appointment. I need your confirmation to delete the other task:"
+  }
+}
